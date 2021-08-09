@@ -4,7 +4,7 @@ Notes on running on GREENE/HUDSON NYU cluster:
 For mounting and running on NVIDIA GPUs with PySIMBI\n
 First need to export hip to cuda runtime\n
 ```bash
-export HIP_PLATFORM=nvidia; export HIP_RUNTIME=cida; export HIP_COMPILER=nvcc;
+export HIP_PLATFORM=nvidia; export HIP_RUNTIME=cuda; export HIP_COMPILER=nvcc;
 ```
 Now bind rocm container to cuda/conda overlays
 ```bash
