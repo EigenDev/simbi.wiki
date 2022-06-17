@@ -9,12 +9,12 @@ singularity exec --overlay /scratch/work/public/singularity/hudson/images/cuda11
 ```
 
 Export hip to cuda runtime\n
-### ROCM
+### CUDA
 ```bash
 export HIP_PLATFORM=nvidia; export HIP_RUNTIME=cuda; export HIP_COMPILER=nvcc;
 ```
 Export hip to rocm runtime\n
-### CUDA
+### ROCM
 ```bash
 export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ```
