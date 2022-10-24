@@ -27,11 +27,11 @@ export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ```
 ### A100
 2D SRHD -- 500 MZPS 
-1D SRHD -- 1.5 GZPS
+1D SRHD -- 1.5 - 1.9 GZPS
 
 ### V100
 2D SRHD -- 300 MZPS
-1D SRHD -- 1.1 GZPS
+1D SRHD -- 1.1 - 1.4 GZPS
 
 ### MI50
 2D SRHD -- 60 MZPS
