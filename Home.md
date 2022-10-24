@@ -24,8 +24,9 @@ export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ```
 
 # Speeds (As of 10/24/2022)
+```
 ### A100
-2D SRHD -- 500 MZPS
+2D SRHD -- 500 MZPS 
 1D SRHD -- 1.5 GZPS
 
 ### V100
@@ -35,5 +36,5 @@ export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ### MI50
 2D SRHD -- 60 MZPS
 1D SRHD -- 300 MZPS
-
+```
 
