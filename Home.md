@@ -36,6 +36,7 @@ export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ### NVIDIA 3060
 2D SRHD -- 15 MZPS
 1D SRHD -- 47 - 52 MZPS
+
 ### MI50
 2D SRHD -- 60 MZPS
 1D SRHD -- 300 MZPS
