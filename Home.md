@@ -25,14 +25,17 @@ export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 
 # Speeds (As of 10/24/2022)
 ```
-### A100
+### NVIDIA A100
 2D SRHD -- 500 MZPS 
 1D SRHD -- 1.5 - 1.9 GZPS
 
-### V100
+### NVIDIA V100
 2D SRHD -- 300 MZPS
 1D SRHD -- 1.1 - 1.4 GZPS
 
+### NVIDIA 3060
+2D SRHD -- 15 MZPS
+1D SRHD -- 47 - 52 MZPS
 ### MI50
 2D SRHD -- 60 MZPS
 1D SRHD -- 300 MZPS
