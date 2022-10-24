@@ -23,3 +23,17 @@ singularity exec --overlay ../overlay/overlay-15GB-500K.ext3 /scratch/work/publi
 export HIP_PLATFORM=amd; export HIP_RUNTIME=rocm; export HIP_COMPILER=hipcc;
 ```
 
+# Speeds (As of 10/24/2022)
+### A100
+2D SRHD -- 500 MZPS
+1D SRHD -- 1.5 GZPS
+
+### V100
+2D SRHD -- 300 MZPS
+1D SRHD -- 1.1 GZPS
+
+### MI50
+2D SRHD -- 60 MZPS
+1D SRHD -- 300 MZPS
+
+
