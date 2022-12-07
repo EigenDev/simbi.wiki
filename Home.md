@@ -37,7 +37,7 @@ singularity exec --overlay ../overlay/overlay-15GB-500K.ext3 /scratch/work/publi
 ### RK2 Speeds -- (accounting for adaptive_dt + new AtomicMin function) --- As of 12/07/2022
 ```
 ### NVIDIA A100
-2D SRHD (thermal_bomb w/ zpd=2048) -- 350 MZPS 
+2D SRHD (thermal_bomb w/ zpd=2048) -- 362 MZPS 
 1D SRHD (mignone_bodo and marti_muller) -- 1.2 GZPS 
 
 ### NVIDIA V100
