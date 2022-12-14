@@ -14,7 +14,7 @@ singularity exec --overlay /scratch/work/public/singularity/hudson/images/cuda11
 singularity exec --overlay ../overlay/overlay-15GB-500K.ext3 /scratch/work/public/singularity/hudson/images/rocm4.2-ubuntu20.04.sif /bin/bash
 ```
 
-## Benchmarks
+# Benchmarks
 ### RK2 Speeds --- As of 10/24/2022
 ```
 ### NVIDIA A100
