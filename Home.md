@@ -9,7 +9,7 @@ singularity exec --overlay /scratch/work/public/singularity/hudson/images/cuda11
 ```
 
 ## ROCM
-### Now bind ROCm container to rocm/conda overlays
+### Bind ROCm container to rocm/conda overlays
 ```bash
 singularity exec --overlay ../overlay/overlay-15GB-500K.ext3 /scratch/work/public/singularity/rocm5.4-ubuntu22.04.1.sif /bin/bash
 ```
