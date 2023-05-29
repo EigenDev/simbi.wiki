@@ -5,7 +5,7 @@ For mounting and running on NVIDIA GPUs with PySIMBI<br>
 ## CUDA
 ### Bind ROCm container to cuda/conda overlays
 ```bash
-singularity exec --overlay /scratch/work/public/singularity/hudson/images/cuda11.1.74-ubuntu20.4.2.sqf:ro --overlay ../overlay/overlay-15GB-500K.ext3 --nv --bind /share/apps/cuda/11.1.74:/usr/local/cuda /scratch/work/public/singularity/rocm5.4-ubuntu22.04.1.sif /bin/bash
+singularity exec --overlay /scratch/work/public/singularity/hudson/images/cuda11.1.74-ubuntu20.4.2.sqf:ro --overlay ../overlay/overlay-15GB-500K.ext3:ro --nv --bind /share/apps/cuda/11.1.74:/usr/local/cuda /scratch/work/public/singularity/rocm5.4-ubuntu22.04.1.sif /bin/bash
 ```
 
 ## ROCM
